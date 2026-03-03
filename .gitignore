@@ -1,0 +1,46 @@
+# =========================
+# Build Artifacts
+# =========================
+
+# Compiled output directory
+build/
+
+# Object files
+*.o
+
+# Static libraries
+*.a
+
+# Shared libraries
+*.so
+*.dylib
+
+# Executables (Windows)
+*.exe
+
+# =========================
+# Debug / Runtime Artifacts
+# =========================
+
+# macOS debug symbols
+*.dSYM/
+
+# Valgrind core dumps
+vgcore.*
+
+# Logs
+*.log
+
+# =========================
+# OS Generated Files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor Local Overrides
+# =========================
+
+# Optional: ignore local VSCode settings only
+.vscode/settings.json
